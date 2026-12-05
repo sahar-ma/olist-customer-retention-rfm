@@ -1,0 +1,8 @@
+﻿paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  figures: "reports/figures"
+
+rfm:
+  reference_date: null
+  quantiles: 4
